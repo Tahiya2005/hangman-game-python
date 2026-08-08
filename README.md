@@ -54,7 +54,7 @@ hangman-game/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/your-username/hangman-game-python.git
+git clone https://github.com/Tahiya2005/hangman-game-python.git
 ```
 
 ### Navigate to the project
