@@ -98,7 +98,7 @@ while play_again == "Y":
             print(Fore.GREEN + "🎉 CONGRATULATIONS! 🎉")
             print()
             print(f"You guessed the word: {word}")
-            print(f"You finished with {lives} lives remaining! ❤️")
+            print(f"You finished with {lives} {'life' if lives == 1 else 'lives'} remaining! ❤️")
             print("=" * 40)
             game_won = True
             games_won += 1
